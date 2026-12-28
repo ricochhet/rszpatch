@@ -1,0 +1,12 @@
+build
+.test
+target
+*.exe
+*.obj
+*.bin
+*.o
+.releases
+*.syso
+*.log
+v4
+refs
